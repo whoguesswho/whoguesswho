@@ -10,11 +10,11 @@
 ```
 
 ### `$ whoami`
-Студент 4 курса РТУ МИРЭА и начинающий специалист в области ИБ. Изучаю пентест, копаюсь в AI-безопасности, сижу на Linux и потихоньку собираю здесь свои заметки и пет-проекты.
+4th-year InfoSec student at RTU MIREA and aspiring cybersecurity specialist. Exploring pentesting and AI security, daily-driving Linux, and slowly gathering my notes and pet projects here.
 
 ---
 
-### `$ netstat -tulnp` (Связь)
+### `$ netstat -tulnp`
 * **Telegram:** [@wh0gu3sswh0](https://t.me/wh0gu3sswh0)
 * **HackerLab:** [HackerLab](https://hackerlab.pro/users/wh0gu3sswh0)
 
