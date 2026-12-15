@@ -15,8 +15,8 @@
 ---
 
 ### `$ netstat -tulnp` (Связь)
-* **Telegram:** [@wh0gu3sswh0](https://t.me)
-* **HackerLab:** [HackerLab](https://hackerlab.pro)
+* **Telegram:** [@wh0gu3sswh0](https://t.me/wh0gu3sswh0)
+* **HackerLab:** [HackerLab](https://hackerlab.pro/users/wh0gu3sswh0)
 
 ```text
 [whoguesswho@github ~]\$ echo "Stay curious." && exit
